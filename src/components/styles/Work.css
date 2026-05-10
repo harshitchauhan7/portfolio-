@@ -85,6 +85,9 @@
 .work-info > p {
   width: 90%;
 }
+.work-description-title {
+  margin-top: 18px !important;
+}
 .work-image {
   display: flex;
   width: 100%;

@@ -1,6 +1,43 @@
 import "./styles/Career.css";
 
 const Career = () => {
+  const entries = [
+    {
+      role: "Junior Web Developer",
+      place: "K and A Technology, Noida",
+      date: "Apr 2025 - Present",
+      description:
+        "Engineered and maintained 3+ responsive MERN applications, improved page load speed by 20%, built reusable React components, integrated REST APIs, and resolved 25+ UI/UX bugs.",
+    },
+    {
+      role: "Software Engineering Intern",
+      place: "Dataman Computer System",
+      date: "Nov 2023 - Jan 2024",
+      description:
+        "Designed an ed-tech platform for course purchase, access, tracking, upload workflows, and admin management, improving engagement by 20% and reducing manual operations by 30%.",
+    },
+    {
+      role: "B.E. Computer Science",
+      place: "Chandigarh University, Mohali",
+      date: "Aug 2022 - 2025",
+      description:
+        "Bachelor of Engineering in Computer Science and Engineering with GPA 7.18.",
+    },
+    {
+      role: "Diploma",
+      place: "Rustam ji Institute of Technology (BSF)",
+      date: "Mar 2018 - Mar 2022",
+      description: "Diploma program completed with GPA 7.44.",
+    },
+    {
+      role: "Certifications & Publication",
+      place: "Azure, Oracle Cloud, Research",
+      date: "2023 - 2025",
+      description:
+        "Microsoft Azure Fundamentals AZ-900, Oracle Cloud Infrastructure 2025 DevOps Professional, Oracle Cloud Infrastructure 2024 Generative AI Professional, and Predictive Performance in Automotive Industries publication.",
+    },
+  ];
+
   return (
     <div className="career-section section-container">
       <div className="career-container">
@@ -12,48 +49,18 @@ const Career = () => {
           <div className="career-timeline">
             <div className="career-dot"></div>
           </div>
-          <div className="career-info-box">
-            <div className="career-info-in">
-              <div className="career-role">
-                <h4>Position In Company</h4>
-                <h5>Company Name</h5>
+          {entries.map((entry) => (
+            <div className="career-info-box" key={entry.role}>
+              <div className="career-info-in">
+                <div className="career-role">
+                  <h4>{entry.role}</h4>
+                  <h5>{entry.place}</h5>
+                </div>
+                <h3>{entry.date}</h3>
               </div>
-              <h3>20XX</h3>
+              <p>{entry.description}</p>
             </div>
-            <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim
-              labore sit non ipsum temporibus quidem, deserunt eaque officiis
-              mollitia ratione suscipit repellat.
-            </p>
-          </div>
-          <div className="career-info-box">
-            <div className="career-info-in">
-              <div className="career-role">
-                <h4>Position In Company</h4>
-                <h5>Company Name</h5>
-              </div>
-              <h3>20XX</h3>
-            </div>
-            <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim
-              labore sit non ipsum temporibus quidem, deserunt eaque officiis
-              mollitia ratione suscipit repellat.
-            </p>
-          </div>
-          <div className="career-info-box">
-            <div className="career-info-in">
-              <div className="career-role">
-                <h4>Position In Company</h4>
-                <h5>Company Name</h5>
-              </div>
-              <h3>NOW</h3>
-            </div>
-            <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim
-              labore sit non ipsum temporibus quidem, deserunt eaque officiis
-              mollitia ratione suscipit repellat.
-            </p>
-          </div>
+          ))}
         </div>
       </div>
     </div>
